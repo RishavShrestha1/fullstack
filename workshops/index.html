@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>learn Coding Online</title>
+  <title>Learn Coding Online</title>
   <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
-  <header>
-    <h2>Learn Coding Online</h2>
+  <header class="site-header">
+    <h2 class="brand">Learn Coding Online</h2>
     <nav>
       <a href="#courses">Courses</a>
       <a href="#media">Lessons</a>
+      <a href="#resources">Resources</a>
       <a href="#about">About</a>
       <a href="login.html" class="btn">Login</a>
     </nav>
@@ -20,67 +21,89 @@
 
   <section class="hero">
     <h1>Online Courses</h1>
-    <p>simple lessons to build your programming strengths overtime.</p>
+    <p>Simple lessons to build your programming strengths over time.</p>
     <a href="#courses" class="btn">Start Learning</a>
   </section>
 
-  <section id="courses" class="section">
-    <h2>Courses</h2>
-    <div class="cards">
-      <div class="card">
-        <img src="def2.jpg" alt="HTML and CSS">
-        <div class="card-content">
-          <h3>HTML &amp; CSS</h3>
-          <p>Build and style web pages from scratch.</p>
-          <a href="#">View Course</a>
+  <div class="layout">
+    <main>
+      <section id="courses" class="section">
+        <h2>Courses</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="def2.jpg" alt="Laptop showing HTML and CSS code">
+            <div class="card-content">
+              <h3>HTML &amp; CSS</h3>
+              <p>Build and style web pages from scratch.</p>
+              <a href="#">View Course</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="def2.jpg" alt="Java programming code on a screen">
+            <div class="card-content">
+              <h3>Java</h3>
+              <p>Learn object-oriented programming.</p>
+              <a href="#">View Course</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="def2.jpg" alt="Python script running in a terminal">
+            <div class="card-content">
+              <h3>Python</h3>
+              <p>Write easy Python scripts and solve real-life problems.</p>
+              <a href="#">View Course</a>
+            </div>
+          </article>
         </div>
-      </div>
+      </section>
 
-      <div class="card">
-        <img src = "def2.jpg" alt="Java Programming">
-        <div class="card-content">
-          <h3>Java</h3>
-          <p>Learn object-oriented programming.</p>
-          <a href="def.jpg">View Course</a>
+      <section id="media" class="section light">
+        <h2>Free Sample Lessons</h2>
+        <div class="media-box">
+          <figure class="media-item">
+            <video controls>
+              <source src="waterfall.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </figure>
+          <figure class="media-item">
+            <audio controls>
+              <source src="tune.mp3" type="audio/mpeg">
+              Your browser does not support the audio tag.
+            </audio>
+            <figcaption>Audio Lesson: Study Tips</figcaption>
+          </figure>
         </div>
-      </div>
+      </section>
 
-      <div class="card">
-        <img src="def2.jpg" alt="Python Programming">
-        <div class="card-content">
-          <h3>Python</h3>
-          <p>Write easy python scripts and solve real life problems easily.</p>
-          <a href="#">View Course</a>
-        </div>
-      </div>
-    </div>
-  </section>
+      <section id="resources" class="section">
+        <h2>Study Resources</h2>
+        <ul>
+          <li><a href="https://developer.mozilla.org" target="_blank" >MDN Web Docs</a> – the HTML and CSS reference</li>
+          <li><a href="https://www.w3schools.com" target="_blank" >W3Schools</a> – quick tutorials and examples</li>
+          <li><a href="https://docs.python.org/3/tutorial/" target="_blank" >Python Tutorial</a> – official beginner guide</li>
+        </ul>
+      </section>
 
-  <section id="media" class="section light">
-    <h2>Free Sample Lessons</h2>
-    <div class="media-box">
-      <div class="media-item">
-        <h3>Video Tutorial: Intro to Coding</h3>
-        <video controls>
-          <source src="waterfall.mp4" type="video/3gpp">
-          Your browser does not support the video tag.
-        </video>
-      </div>
+      <section id="about" class="section light">
+        <h2>About Us</h2>
+        <p>We offer beginner-friendly lessons and practice exercises.</p>
+      </section>
+    </main>
 
-      <div class="media-item">
-        <h3>Audio Lesson: Study Tips</h3>
-        <audio controls>
-          <source src="tune.mp3" type="audio/mpeg">
-          Your browser does not support the audio tag.
-        </audio>
-      </div>
-    </div>
-  </section>
-
-  <section id="about" class="section">
-    <h2>About Us</h2>
-    <p>We offer beginner-friendly lessons and practice exercises.</p>
-  </section>
+    <aside class="sidebar">
+      <h3>Announcements</h3>
+      <ul>
+        <li>New Python module added this week</li>
+      </ul>
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#courses">All courses</a></li>
+        <li><a href="#media">Sample lessons</a></li>
+        <li><a href="#resources">Resources</a></li>
+      </ul>
+    </aside>
+  </div>
 
   <footer>
     <p>© 2026 Online Course</p>
